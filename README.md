@@ -24,14 +24,12 @@ A simple terminal-based Wordle clone built in Python in **under an hour** using 
    ```
 2. Navigate into the project folder:
    ```bash
-   cd your-repo-name
+   cd wardle_in_python
    ```
 3. Run the game with Python:
    ```bash
    python wardle.py
    ```
-   *(Replace `wardle.py` with the actual name of your Python file.)*
-
 ---
 
 ## 🤝 Contributing & Forking
